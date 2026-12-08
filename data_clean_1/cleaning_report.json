@@ -1,0 +1,110 @@
+{
+  "input_counts": {
+    "pos": 449,
+    "neg": 442
+  },
+  "dropped_unmatched_evidence": 0,
+  "unmatched_refs": 9,
+  "match_methods": {
+    "exact": 709,
+    "spans": 57,
+    "contained": 91,
+    "fuzzy": 16,
+    "none": 9
+  },
+  "docs_with_encoding_repair": 464,
+  "docs_detokenized": {
+    "wiki": 295,
+    "news": 44
+  },
+  "evidence_missing_period_repairs": 32,
+  "glue_repairs": {
+    "pos": {
+      "docs": 449,
+      "docs_with_fix": 284,
+      "fixes": 524
+    },
+    "neg": {
+      "docs": 442,
+      "docs_with_fix": 51,
+      "fixes": 73
+    }
+  },
+  "groups": 626,
+  "groups_linked_by_text_similarity": 17,
+  "splits": {
+    "train": {
+      "docs": 621,
+      "docs_pos": 313,
+      "sentences": 22289,
+      "pos_sentences": 602,
+      "labels_incomplete": 46,
+      "docs_neg": 308
+    },
+    "val": {
+      "docs": 135,
+      "docs_pos": 68,
+      "sentences": 4766,
+      "pos_sentences": 123,
+      "labels_incomplete": 12,
+      "docs_neg": 67
+    },
+    "test": {
+      "docs": 135,
+      "docs_pos": 68,
+      "sentences": 4593,
+      "pos_sentences": 133,
+      "labels_incomplete": 6,
+      "docs_neg": 67
+    }
+  },
+  "split_doc_types": {
+    "train": {
+      "story": 203,
+      "news": 218,
+      "wiki": 200
+    },
+    "val": {
+      "story": 36,
+      "news": 51,
+      "wiki": 48
+    },
+    "test": {
+      "story": 45,
+      "news": 43,
+      "wiki": 47
+    }
+  },
+  "spacing_only_baseline_after_cleaning_input": {
+    "train": {
+      "sentence_precision": 0.41710296684118675,
+      "sentence_recall": 0.4306306306306306,
+      "sentence_f1": 0.4237588652482269,
+      "doc_accuracy": 0.7906602254428341,
+      "doc_precision": 0.8704453441295547,
+      "doc_recall": 0.6869009584664537,
+      "doc_f1": 0.7678571428571428,
+      "evidence_sentence_has_glue_rate": 0.6741214057507987
+    },
+    "val": {
+      "sentence_precision": 0.39,
+      "sentence_recall": 0.35135135135135137,
+      "sentence_f1": 0.3696682464454976,
+      "doc_accuracy": 0.725925925925926,
+      "doc_precision": 0.803921568627451,
+      "doc_recall": 0.6029411764705882,
+      "doc_f1": 0.6890756302521008,
+      "evidence_sentence_has_glue_rate": 0.6029411764705882
+    },
+    "test": {
+      "sentence_precision": 0.3333333333333333,
+      "sentence_recall": 0.28346456692913385,
+      "sentence_f1": 0.30638297872340425,
+      "doc_accuracy": 0.7111111111111111,
+      "doc_precision": 0.8085106382978723,
+      "doc_recall": 0.5588235294117647,
+      "doc_f1": 0.6608695652173914,
+      "evidence_sentence_has_glue_rate": 0.5588235294117647
+    }
+  }
+}

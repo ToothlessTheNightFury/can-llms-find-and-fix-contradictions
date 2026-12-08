@@ -1,0 +1,13 @@
+model,variant,task,eligible_docs,repairs,repair_rate,target_correct_rate,edits,deletes,keeps,insert_delete_rate,replace_edit_rate,scored_edits,exact_match_rate,mean_char_similarity,mean_key_word_recall,mean_words_changed,mean_words_changed_needed,median_over_edit_words,mean_length_change_words,repairs_on_clean_docs
+gemini-4-carbon,zero_shot,in_call,68,65,0.9559,0.9846,34,31,0,0.8158,1.0,18,0.2222,0.9588,0.3843,2.5556,3.4444,0.0,-0.5556,13
+gemini-4-carbon,few_shot,in_call,68,68,1.0,0.9853,43,25,0,0.6579,1.0,19,0.4211,0.9657,0.5438,3.0,3.5789,0.0,-0.1053,13
+claude-fable-5.2,zero_shot,in_call,68,67,0.9853,0.9851,44,23,0,0.6053,1.0,19,0.5789,0.9772,0.6754,2.6316,3.5789,0.0,-0.2632,12
+claude-fable-5.2,few_shot,in_call,68,68,1.0,0.9706,50,18,0,0.4737,1.0,19,0.5789,0.9774,0.6754,2.5789,3.5789,0.0,-0.3684,11
+gpt-6.2-astra,zero_shot,in_call,68,64,0.9412,0.9531,54,10,0,0.2632,1.0,15,0.1333,0.937,0.2527,2.4,3.5333,0.0,-0.6667,10
+gpt-6.2-astra,few_shot,in_call,68,64,0.9412,0.9531,52,12,0,0.3158,1.0,15,0.1333,0.9393,0.2527,2.4667,3.5333,0.0,-0.7333,10
+gpt-6.2-astra_backup,zero_shot,in_call,68,63,0.9265,0.9524,53,10,0,0.2632,1.0,15,0.1333,0.937,0.2527,2.4,3.5333,0.0,-0.6667,10
+gpt-6.2-astra_backup,few_shot,in_call,68,62,0.9118,0.9516,50,12,0,0.3243,1.0,15,0.1333,0.9393,0.2527,2.4667,3.5333,0.0,-0.7333,10
+gemini-4-carbon,zero_shot,oracle,30,30,1.0,1.0,30,0,0,nan,1.0,20,0.2,0.9533,0.3229,2.65,3.5,0.0,-0.7,
+claude-fable-5.2,zero_shot,oracle,30,30,1.0,1.0,30,0,0,nan,1.0,20,0.6,0.9794,0.7291,2.8,3.5,0.0,-0.2,
+gpt-6.2-astra,zero_shot,oracle,30,29,0.9667,1.0,29,0,0,nan,1.0,19,0.0526,0.9287,0.2522,3.1053,3.6316,0.0,-0.7895,
+gpt-6.2-astra_backup,zero_shot,oracle,30,28,0.9333,1.0,28,0,0,nan,1.0,19,0.0526,0.9287,0.2522,3.1053,3.6316,0.0,-0.7895,

@@ -1,0 +1,142 @@
+{
+  "cleaning_version": 2,
+  "input_counts": {
+    "pos": 449,
+    "neg": 442
+  },
+  "boilerplate_removed": {
+    "pos": {},
+    "neg": {
+      "email_footer": 149,
+      "cnn_dateline": 113
+    }
+  },
+  "docs_with_paragraph_breaks_flattened": {
+    "pos": 150,
+    "neg": 262
+  },
+  "dropped_unmatched_evidence": 0,
+  "unmatched_refs": 10,
+  "match_methods": {
+    "exact": 719,
+    "spans": 50,
+    "contained": 80,
+    "fuzzy": 23,
+    "none": 10
+  },
+  "docs_with_encoding_repair": 464,
+  "docs_detokenized": {
+    "wiki": 295,
+    "news": 34
+  },
+  "evidence_missing_period_repairs": 32,
+  "glue_repairs": {
+    "pos": {
+      "docs": 449,
+      "docs_with_fix": 284,
+      "fixes": 526
+    },
+    "neg": {
+      "docs": 442,
+      "docs_with_fix": 40,
+      "fixes": 68
+    }
+  },
+  "groups": 626,
+  "groups_linked_by_text_similarity": 17,
+  "splits": {
+    "train": {
+      "docs": 621,
+      "docs_pos": 313,
+      "sentences": 21236,
+      "pos_sentences": 599,
+      "labels_incomplete": 47,
+      "docs_neg": 308
+    },
+    "val": {
+      "docs": 135,
+      "docs_pos": 68,
+      "sentences": 4475,
+      "pos_sentences": 121,
+      "labels_incomplete": 12,
+      "docs_neg": 67
+    },
+    "test": {
+      "docs": 135,
+      "docs_pos": 68,
+      "sentences": 4345,
+      "pos_sentences": 131,
+      "labels_incomplete": 6,
+      "docs_neg": 67
+    }
+  },
+  "split_doc_types": {
+    "train": {
+      "story": 203,
+      "news": 218,
+      "wiki": 200
+    },
+    "val": {
+      "story": 36,
+      "news": 51,
+      "wiki": 48
+    },
+    "test": {
+      "story": 45,
+      "news": 43,
+      "wiki": 47
+    }
+  },
+  "spacing_only_baseline_after_cleaning_input": {
+    "train": {
+      "sentence_precision": 0.42628774422735344,
+      "sentence_recall": 0.4355716878402904,
+      "sentence_f1": 0.43087971274685816,
+      "doc_accuracy": 0.8035426731078905,
+      "doc_precision": 0.8962655601659751,
+      "doc_recall": 0.6900958466453674,
+      "doc_f1": 0.779783393501805,
+      "evidence_sentence_has_glue_rate": 0.6773162939297125
+    },
+    "val": {
+      "sentence_precision": 0.42391304347826086,
+      "sentence_recall": 0.3577981651376147,
+      "sentence_f1": 0.3880597014925373,
+      "doc_accuracy": 0.7555555555555555,
+      "doc_precision": 0.8723404255319149,
+      "doc_recall": 0.6029411764705882,
+      "doc_f1": 0.7130434782608696,
+      "evidence_sentence_has_glue_rate": 0.6029411764705882
+    },
+    "test": {
+      "sentence_precision": 0.31896551724137934,
+      "sentence_recall": 0.296,
+      "sentence_f1": 0.3070539419087137,
+      "doc_accuracy": 0.7111111111111111,
+      "doc_precision": 0.8085106382978723,
+      "doc_recall": 0.5588235294117647,
+      "doc_f1": 0.6608695652173914,
+      "evidence_sentence_has_glue_rate": 0.5588235294117647
+    }
+  },
+  "leak_audit": {
+    "doc_surface_features_auroc": {
+      "all": 0.513,
+      "news": 0.637,
+      "wiki": 0.511,
+      "story": 0.473
+    },
+    "doc_word_tfidf_auroc": {
+      "all": 0.519,
+      "news": 0.729,
+      "wiki": 0.488,
+      "story": 0.467
+    },
+    "sentence_only_char_tfidf": {
+      "sent_auroc": 0.568,
+      "sent_ap": 0.034,
+      "sent_ap_chance": 0.028,
+      "localize_top1": 0.044
+    }
+  }
+}

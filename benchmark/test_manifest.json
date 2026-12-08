@@ -1,0 +1,27 @@
+{
+  "split": "test",
+  "prompt_version": "v1",
+  "data_dir": "C:\\Users\\benso\\Proton Drive\\kiyomi.yee\\My files\\Kiyomi\\SJSU\\CS 171\\Final Project\\python\\data_clean_v2",
+  "documents": 135,
+  "contradictory": 68,
+  "clean": 67,
+  "items": {
+    "main|zero_shot": 135,
+    "main|few_shot": 135,
+    "oracle|zero_shot": 30
+  },
+  "repair_keys": {
+    "insert_delete": 38,
+    "replace_with_original": 20,
+    "replace_needs_hand_audit": 10
+  },
+  "few_shot_examples": [
+    "3488771912_5",
+    "news_train_169"
+  ],
+  "approx_input_tokens_per_item": {
+    "main|zero_shot": 1725,
+    "main|few_shot": 3752,
+    "oracle|zero_shot": 1478
+  }
+}
